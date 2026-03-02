@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resultados del formulario</title>
+
+    <!-- ✅ Conectar CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="header__text">
+            <h1>Formulario enviado</h1>
+            <p>Gracias por rellenar el formulario</p>
+        </div>
+    </header>
+
+    <main>
+        <section class="main__rez">
+            <h2 class="main__title main__title--margin">Tus datos</h2>
+
+            <p><strong>Nombre:</strong> {{ name }}</p>
+            <p><strong>Dirección:</strong> {{ address }}</p>
+            <p><strong>Email:</strong> {{ email }}</p>
+            <p><strong>Hora de visita:</strong> {{ time }}</p>
+            <p><strong>Fecha:</strong> {{ date }}</p>
+
+            <a href="/" class="main__link">Volver al inicio</a>
+        </section>
+    </main>
+
+</body>
+</html>
